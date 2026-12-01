@@ -2,15 +2,17 @@ name: AI Emergency Holidays Updater
 
 on:
   schedule:
-    # Run every 3 hours on non-round minute (:23) to avoid GitHub Actions :00 queue drops
-    - cron: "23 */3 * * *"
+    # Hourly during Iran peak closure announcement hours (15:53-23:53 Tehran = 12-20 UTC)
+    - cron: "23 12-20 * * *"
+    # Every 3 hours outside peak hours
+    - cron: "23 0,3,6,9,21 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: smartcal-pwa-holidays-ai
+  group: smartcal-holidays-ai
   cancel-in-progress: false
 
 jobs:
@@ -38,7 +40,7 @@ jobs:
           git config user.name "SmartCal AI Bot"
           git config user.email "actions@users.noreply.github.com"
           BRANCH="${GITHUB_REF_NAME:-main}"
-          git add holidays.json 2>/dev/null || true
+          git add holidays.json app/src/main/assets/www/holidays.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "No new emergency holidays detected."
             exit 0
