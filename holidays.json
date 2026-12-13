@@ -1,12 +1,1946 @@
 {
+  "emergency": {
+    "1405-9-2": [
+      {
+        "title": "غیرحضوری شدن مدارس کهگیلویه و بویراحمد",
+        "reason": "پیشگیری از گسترش ویروس آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کهگیلویه و بویراحمد"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا"
+      }
+    ],
+    "1405-9-3": [
+      {
+        "title": "غیرحضوری شدن مدارس کهگیلویه و بویراحمد",
+        "reason": "پیشگیری از گسترش ویروس آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کهگیلویه و بویراحمد"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا"
+      }
+    ],
+    "1405-9-4": [
+      {
+        "title": "غیرحضوری شدن مدارس کهگیلویه و بویراحمد",
+        "reason": "پیشگیری از گسترش ویروس آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کهگیلویه و بویراحمد"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا"
+      }
+    ],
+    "1405-9-7": [
+      {
+        "title": "غیرحضوری شدن مدارس سیرجان در ۷ آذرماه به دلیل شیوع آنفلوآنزا",
+        "reason": "شیوع آنفولانزا و بیماری‌های تنفسی فصلی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "سیرجان"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا, خبرگزاری مهر, خبرآنلاین"
+      },
+      {
+        "title": "مدارس کردستان، شنبه ۷ آذر به دلیل شیوع آنفلوآنزا تعطیل شد",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کردستان"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      }
+    ],
+    "1405-9-8": [
+      {
+        "title": "غیرحضوری شدن مدارس ۵ شهرستان کردستان",
+        "reason": "",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "سنندج",
+          "سقز",
+          "مریوان",
+          "بانه",
+          "دهگلان"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      }
+    ],
+    "1405-9-9": [
+      {
+        "title": "تعطیلی دستگاه‌های اجرایی، بانک‌ها، دانشگاه‌ها و مدارس قم",
+        "reason": "برگزاری رزمایش بزرگ اقتدار جانفدایان",
+        "type": "holiday",
+        "nationwide": false,
+        "scope": "all",
+        "cities": [
+          "قم"
+        ],
+        "isHoliday": true,
+        "source": "ایرنا"
+      },
+      {
+        "title": "مدارس و مراکز آموزش عالی یزد غیرحضوری شد",
+        "reason": "شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "یزد"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "فعالیت مدارس و مراکز آموزشی هشت شهرستان خوزستان غیرحضوری شد",
+        "reason": "افزایش شاخص آلودگی هوا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خوزستان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      }
+    ],
+    "1405-9-10": [
+      {
+        "title": "غیرحضوری شدن مدارس کرمان به دلیل شیوع بیماری‌های تنفسی",
+        "reason": "شیوع بیماری‌های تنفسی از جمله آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرمان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس زابل به دلیل شیوع آنفلوانزا",
+        "reason": "شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "زابل"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا"
+      },
+      {
+        "title": "تعطیلی برخی مدارس آذربایجان غربی",
+        "reason": "شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "آذربایجان غربی"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس گیلان به دلیل شیوع بیماری آنفلوآنزا",
+        "reason": "شیوع بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان بوشهر",
+        "reason": "پیشگیری از گسترش آنفولانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "بوشهر"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس خوزستان",
+        "reason": "شیوع آنفلوآنزای فصلی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خوزستان"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      }
+    ],
+    "1405-9-11": [
+      {
+        "title": "تعطیلی دستگاه‌های اجرایی، ادارات، بانک‌ها و نهادهای عمومی شهر تهران در روز چهارشنبه",
+        "reason": "آلودگی هوا",
+        "type": "holiday",
+        "nationwide": false,
+        "scope": "offices",
+        "cities": [
+          "تهران"
+        ],
+        "isHoliday": true,
+        "source": "خبرآنلاین"
+      },
+      {
+        "title": "تعطیلی فعالیت‌های اداری و مجازی‌شدن کلاس‌های دانشگاه آزاد استان تهران در روز چهارشنبه",
+        "reason": "تسهیل تردد هیئت‌های شرکت‌کننده در اجلاس سران اکو",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "offices",
+        "cities": [
+          "تهران"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان بوشهر",
+        "reason": "پیشگیری از گسترش آنفولانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "بوشهر"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های خوزستان",
+        "reason": "تصمیم استانداری",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خوزستان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس کرمانشاه",
+        "reason": "شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرمانشاه"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا، خبرگزاری مهر"
+      },
+      {
+        "title": "مدارس آذربایجان غربی چهارشنبه غیرحضوری شد",
+        "reason": "تصمیم کمیته سلامت استان",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "آذربایجان غربی",
+          "ارومیه"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس لرستان",
+        "reason": "قطع زنجیره شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "لرستان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس اردبیل",
+        "reason": "شیوع آنفلوآنزا و سرمای هوا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "اردبیل"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس آذربایجان غربی",
+        "reason": "تصمیم کمیته سلامت استان",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "آذربایجان غربی"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس شهر تهران",
+        "reason": "برگزاری اجلاس سران اکو",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "تهران"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا اجتماعی"
+      }
+    ],
+    "1405-9-12": [
+      {
+        "title": "غیرحضوری شدن مدارس اردبیل",
+        "reason": "شیوع آنفلوآنزا و سرمای هوا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "اردبیل"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      }
+    ],
+    "1405-9-14": [
+      {
+        "title": "غیرحضوری شدن مدارس استان البرز",
+        "reason": "پیشگیری از شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "البرز"
+        ],
+        "isHoliday": false,
+        "source": "مهر اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان قزوین",
+        "reason": "پیشگیری از گسترش شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "قزوین"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان اردبیل",
+        "reason": "پیشگیری از شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "اردبیل"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس البرز",
+        "reason": "شیوع آنفلوانزا و حفظ سلامت دانش‌آموزان",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "البرز",
+          "کرج"
+        ],
+        "isHoliday": false,
+        "source": "مهر اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و تعطیلی دانشگاه‌های کرمانشاه",
+        "reason": "شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرمانشاه"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر، خبرآنلاین، ایسنا، تابناک"
+      },
+      {
+        "title": "تعطیلی کودکستان‌ها و غیرحضوری شدن مدارس ابتدایی مازندران",
+        "reason": "پیشگیری از گسترش ویروس آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "مازندران"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران، خبرآنلاین"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس خراسان رضوی",
+        "reason": "شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خراسان رضوی"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا، خبرآنلاین"
+      },
+      {
+        "title": "مدارس و دانشگاه‌های لرستان شنبه و یکشنبه غیرحضوری شدند",
+        "reason": "شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "لرستان"
+        ],
+        "isHoliday": false,
+        "source": "مهر، باشگاه خبرنگاران، ایرنا، ایسنا"
+      },
+      {
+        "title": "مدارس و دانشگاه‌های کدام استان‌ها شنبه ۱۴ آذر غیرحضوری شدند؟",
+        "reason": "شیوع آنفلوآنزا و برودت هوا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "های مختلف"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "تداوم آموزش غیرحضوری در برخی مدارس مازندران/ کودکستان‌ها تعطیل است",
+        "reason": "پیشگیری از گسترش آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "مازندران"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های خوزستان",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خوزستان"
+        ],
+        "isHoliday": false,
+        "source": "مهر اجتماعی، ایرنا"
+      },
+      {
+        "title": "کودکستان‌های کاشان و آران‌وبیدگل تعطیل ماندند",
+        "reason": "پیشگیری از بیماری",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کاشان",
+          "آران وبیدگل"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس ابتدایی استان تهران در شنبه و یکشنبه",
+        "reason": "شیوع آنفلوآنزا و قطع زنجیره انتقال",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "تهران"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا، مهر اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس گیلان در روز شنبه",
+        "reason": "شیوع بیماری آنفلوانزا و قطع زنجیره انتقال",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "رشت",
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس شهرکرد در روز شنبه",
+        "reason": "افزایش موارد ابتلا به بیماری‌های حاد تنفسی و آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "شهرکرد"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان فارس در روز شنبه",
+        "reason": "قطع زنجیره انتقال بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "شیراز",
+          "فارس"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس سیستان و بلوچستان در روز شنبه",
+        "reason": "پیشگیری از شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "زاهدان",
+          "سیستان و بلوچستان"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و مراکز آموزشی کهگیلویه و بویراحمد",
+        "reason": "شیوع بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کهگیلویه و بویراحمد"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا، تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن فعالیت تمامی مدارس هرمزگان",
+        "reason": "شیوع بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "هرمزگان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس پاکدشت در روزهای شنبه و یکشنبه",
+        "reason": "شکستن زنجیره انتقال آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "پاکدشت"
+        ],
+        "isHoliday": false,
+        "source": "مهر، مهر اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های خوزستان در روزهای شنبه و یکشنبه",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "اهواز",
+          "خوزستان"
+        ],
+        "isHoliday": false,
+        "source": "مهر"
+      },
+      {
+        "title": "غیرحضوری شدن آموزش مدارس سراسر استان قم",
+        "reason": "پیشگیری از گسترش بیماری آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "قم"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن کودکستان‌ها و تمامی مقاطع تحصیلی گیلان",
+        "reason": "شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس کرمان",
+        "reason": "شیوع ویروس آنفولانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرمان"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر، باشگاه خبرنگاران"
+      },
+      {
+        "title": "فعالیت مدارس استان سیستان و بلوچستان روز شنبه ۱۴ آذرماه غیرحضوری شد",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "سیستان و بلوچستان"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "مدارس استان فارس روز شنبه ۱۴ آذر غیرحضوری شد",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "فارس"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن تمامی مقاطع تحصیلی گیلان",
+        "reason": "شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس تمامی مقاطع تحصیلی خراسان شمالی",
+        "reason": "پیشگیری از شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خراسان شمالی"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      }
+    ],
+    "1405-9-15": [
+      {
+        "title": "غیرحضوری شدن مدارس استان البرز",
+        "reason": "پیشگیری از شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "البرز"
+        ],
+        "isHoliday": false,
+        "source": "مهر اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان قزوین",
+        "reason": "پیشگیری از گسترش شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "قزوین"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان اردبیل",
+        "reason": "پیشگیری از شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "اردبیل"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس البرز",
+        "reason": "شیوع آنفلوانزا و حفظ سلامت دانش‌آموزان",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "البرز",
+          "کرج"
+        ],
+        "isHoliday": false,
+        "source": "مهر اجتماعی"
+      },
+      {
+        "title": "تعطیلی کودکستان‌ها و غیرحضوری شدن مدارس ابتدایی مازندران",
+        "reason": "پیشگیری از گسترش ویروس آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "مازندران"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس ابتدایی استان تهران در شنبه و یکشنبه",
+        "reason": "شیوع آنفلوآنزا و قطع زنجیره انتقال",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "تهران"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا، مهر اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و مراکز آموزشی کهگیلویه و بویراحمد",
+        "reason": "شیوع بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کهگیلویه و بویراحمد"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا، تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن فعالیت تمامی مدارس هرمزگان",
+        "reason": "شیوع بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "هرمزگان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس پاکدشت در روزهای شنبه و یکشنبه",
+        "reason": "شکستن زنجیره انتقال آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "پاکدشت"
+        ],
+        "isHoliday": false,
+        "source": "مهر، مهر اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های خوزستان در روزهای شنبه و یکشنبه",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "اهواز",
+          "خوزستان"
+        ],
+        "isHoliday": false,
+        "source": "مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های خوزستان",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خوزستان"
+        ],
+        "isHoliday": false,
+        "source": "مهر اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس تمامی مقاطع تحصیلی خراسان شمالی",
+        "reason": "پیشگیری از شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خراسان شمالی"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس کرمانشاه در روز یکشنبه",
+        "reason": "شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرمانشاه"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس قم در ۱۵ آذرماه",
+        "reason": "پیشگیری از گسترش بیماری آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "قم"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و تعطیلی کودکستان‌های مازندران",
+        "reason": "پیشگیری و قطع زنجیره گسترش ویروس آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "مازندران"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا"
+      },
+      {
+        "title": "غیرحضوری شدن فعالیت مدارس و دانشگاه‌های همدان",
+        "reason": "پیشگیری از شیوع بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "همدان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا، باشگاه خبرنگاران"
+      },
+      {
+        "title": "تعطیلی مراکز آموزشی آزاد و فعالیت‌های فوق‌برنامه خراسان رضوی",
+        "reason": "پیشگیری از گسترش بیماری‌های حاد تنفسی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خراسان رضوی"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا، باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان سمنان",
+        "reason": "شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "سمنان"
+        ],
+        "isHoliday": false,
+        "source": "مهر اجتماعی"
+      }
+    ],
+    "1405-9-16": [
+      {
+        "title": "غیرحضوری شدن مدارس و تعطیلی کودکستان‌های مازندران در روز دوشنبه",
+        "reason": "پیشگیری و قطع زنجیره گسترش ویروس آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "مازندران"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا"
+      },
+      {
+        "title": "غیرحضوری شدن فعالیت مدارس و دانشگاه‌های همدان",
+        "reason": "پیشگیری از شیوع بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "همدان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا، باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس گیلان در روز دوشنبه",
+        "reason": "شیوع بیماری آنفلوآنزا و حفظ سلامت دانش‌آموزان",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های کردستان",
+        "reason": "شیوع آنفلوآنزا و جلوگیری از گسترش بیماری",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کردستان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک، ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های لرستان",
+        "reason": "پیشگیری از شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "لرستان"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس هرمزگان تا پایان هفته",
+        "reason": "کنترل شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "هرمزگان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن دانشگاه‌های کهگیلویه و بویراحمد تا پایان هفته",
+        "reason": "شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کهگیلویه و بویراحمد"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس آذربایجان‌شرقی تا پایان هفته",
+        "reason": "پیشگیری از گسترش بیماری آنفولانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "آذربایجان شرقی"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس پیشوا، شهریار و ملارد",
+        "reason": "کاهش زنجیره انتقال بیماری آنفولانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "پیشوا",
+          "شهریار",
+          "ملارد"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "تعطیلی و غیرحضوری شدن مدارس و دانشگاه‌های کرمانشاه",
+        "reason": "پیشگیری از شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرمانشاه"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "تعطیلی و غیرحضوری شدن مدارس آذربایجان غربی",
+        "reason": "پیشگیری از شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "آذربایجان غربی"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "تعطیلی مدارس و دانشگاه‌های البرز",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "البرز"
+        ],
+        "isHoliday": false,
+        "source": "مهر اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان اصفهان",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "اصفهان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس شیراز، صدرا و کازرون",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "شیراز",
+          "صدرا",
+          "کازرون"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس برخی شهرستان‌های استان تهران",
+        "reason": "افزایش آمار ابتلای دانش‌آموزان به آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "تهران"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس پیشوا، شهریار و ملارد",
+        "reason": "کاهش زنجیره انتقال بیماری آنفلوآنزا و صیانت از سلامت دانش‌آموزان",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "پیشوا",
+          "شهریار",
+          "ملارد",
+          "تهران"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس البرز",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرج",
+          "البرز"
+        ],
+        "isHoliday": false,
+        "source": "مهر"
+      }
+    ],
+    "1405-9-17": [
+      {
+        "title": "غیرحضوری شدن فعالیت مدارس و دانشگاه‌های همدان",
+        "reason": "پیشگیری از شیوع بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "همدان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا، باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های کردستان",
+        "reason": "شیوع آنفلوآنزا و جلوگیری از گسترش بیماری",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کردستان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک، ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های لرستان",
+        "reason": "پیشگیری از شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "لرستان"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس هرمزگان تا پایان هفته",
+        "reason": "کنترل شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "هرمزگان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن دانشگاه‌های کهگیلویه و بویراحمد تا پایان هفته",
+        "reason": "شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کهگیلویه و بویراحمد"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس آذربایجان‌شرقی تا پایان هفته",
+        "reason": "پیشگیری از گسترش بیماری آنفولانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "آذربایجان شرقی"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن کلاس‌های دانشگاه یزد",
+        "reason": "مدیریت و کنترل شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "یزد"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "تعطیلی و غیرحضوری شدن مدارس و دانشگاه‌های کرمانشاه",
+        "reason": "پیشگیری از شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرمانشاه"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "تعطیلی و غیرحضوری شدن مدارس آذربایجان غربی",
+        "reason": "پیشگیری از شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "آذربایجان غربی"
+        ],
+        "isHoliday": false,
+        "source": "تابناک، فرارو"
+      },
+      {
+        "title": "تعطیلی مدارس و دانشگاه‌های البرز",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "البرز"
+        ],
+        "isHoliday": false,
+        "source": "مهر اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان اصفهان",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "اصفهان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس البرز تا پایان هفته",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرج",
+          "البرز"
+        ],
+        "isHoliday": false,
+        "source": "مهر"
+      },
+      {
+        "title": "مدارس ناحیه ۲ آموزش‌وپرورش شهرری فردا غیرحضوری شد",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "شهرری"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا، تابناک"
+      },
+      {
+        "title": "مدارس سیستان و بلوچستان سه‌شنبه غیرحضوری شد",
+        "reason": "پیشگیری از شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "سیستان و بلوچستان"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "آموزش مدارس بم و سیرجان فردا سه‌شنبه غیرحضوری شد",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "بم",
+          "سیرجان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "مدارس مازندران تا آخر هفته غیرحضوری شد",
+        "reason": "ویروس آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "مازندران"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "مدارس استان خراسان رضوی تا پایان هفته غیرحضوری شد",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خراسان رضوی"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "مدارس و دانشگاه های قزوین تا پایان هفته غیرحضوری شدند",
+        "reason": "پیشگیری از گسترش شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "قزوین"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "مدارس ابتدایی استان گیلان ۱۷ و ۱۸ آذر غیر حضوری شد",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "فعالیت مدارس و دانشگاه های ایلام طی سه شنبه غیر حضوری و چهارشنبه تعطیل اعلام شد",
+        "reason": "شیوع بیماری",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "ایلام"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "آنفلوآنزا مدارس بهارستان را تا پایان هفته غیرحضوری کرد",
+        "reason": "ابتلای بیش از ۳۰ درصد دانش‌آموزان به بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "بهارستان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن تمام مدارس استان تهران",
+        "reason": "قطع زنجیره اپیدمی آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "تهران"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان مرکزی",
+        "reason": "مدیریت بحران",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "مرکزی"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن آموزش تمام مقاطع دانش‌آموزی گیلان",
+        "reason": "آموزش غیرحضوری",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا، ایرنا اجتماعی"
+      },
+      {
+        "title": "غیرحضوری شدن آموزش تمام مقاطع تحصیلی گیلان",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "رشت",
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا اجتماعی"
+      }
+    ],
+    "1405-9-18": [
+      {
+        "title": "غیرحضوری شدن فعالیت مدارس و دانشگاه‌های همدان",
+        "reason": "پیشگیری از شیوع بیماری آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "همدان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا، باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های کردستان",
+        "reason": "شیوع آنفلوآنزا و جلوگیری از گسترش بیماری",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کردستان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک، ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های لرستان",
+        "reason": "پیشگیری از شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "لرستان"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس هرمزگان تا پایان هفته",
+        "reason": "کنترل شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "هرمزگان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن دانشگاه‌های کهگیلویه و بویراحمد تا پایان هفته",
+        "reason": "شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کهگیلویه و بویراحمد"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس آذربایجان‌شرقی تا پایان هفته",
+        "reason": "پیشگیری از گسترش بیماری آنفولانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "آذربایجان شرقی"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن کلاس‌های دانشگاه یزد",
+        "reason": "مدیریت و کنترل شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "یزد"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "تعطیلی و غیرحضوری شدن مدارس و دانشگاه‌های کرمانشاه",
+        "reason": "پیشگیری از شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرمانشاه"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "تعطیلی و غیرحضوری شدن مدارس آذربایجان غربی",
+        "reason": "پیشگیری از شیوع بیماری آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "آذربایجان غربی"
+        ],
+        "isHoliday": false,
+        "source": "تابناک، فرارو"
+      },
+      {
+        "title": "تعطیلی مدارس و دانشگاه‌های البرز",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "البرز"
+        ],
+        "isHoliday": false,
+        "source": "مهر اجتماعی"
+      },
+      {
+        "title": "مدارس مازندران تا آخر هفته غیرحضوری شد",
+        "reason": "ویروس آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "مازندران"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "مدارس استان خراسان رضوی تا پایان هفته غیرحضوری شد",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خراسان رضوی"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "مدارس و دانشگاه های قزوین تا پایان هفته غیرحضوری شدند",
+        "reason": "پیشگیری از گسترش شیوع آنفلوانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "قزوین"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "مدارس ابتدایی استان گیلان ۱۷ و ۱۸ آذر غیر حضوری شد",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "مدارس ناحیه دو شهرری دو روز غیرحضوری شد",
+        "reason": "شیوع آنفولانزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "شهرری"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "فعالیت مدارس و دانشگاه های ایلام طی سه شنبه غیر حضوری و چهارشنبه تعطیل اعلام شد",
+        "reason": "شیوع بیماری",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "ایلام"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس استان مرکزی",
+        "reason": "مدیریت بحران",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "مرکزی"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن آموزش تمام مقاطع دانش‌آموزی گیلان",
+        "reason": "آموزش غیرحضوری",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا، ایرنا اجتماعی"
+      },
+      {
+        "title": "تعطیلی سراسری ادارات و مراکز دولتی کشور",
+        "reason": "شیوع آنفلوآنزا و ضرورت مدیریت مصرف انرژی",
+        "type": "holiday",
+        "nationwide": true,
+        "scope": "nationwide",
+        "cities": [
+          "سراسری"
+        ],
+        "isHoliday": true,
+        "source": "ایرنا، تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن آموزش تمام مقاطع تحصیلی گیلان",
+        "reason": "شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "رشت",
+          "گیلان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا اجتماعی"
+      },
+      {
+        "title": "تعطیلی تمامی دادگستری‌ها و حوزه‌های قضایی کردستان",
+        "reason": "اعلام تعطیلی رسمی حوزه‌های قضایی",
+        "type": "holiday",
+        "nationwide": false,
+        "scope": "offices",
+        "cities": [
+          "کردستان"
+        ],
+        "isHoliday": true,
+        "source": "تابناک"
+      }
+    ],
+    "1405-9-21": [
+      {
+        "title": "مجازی شدن فعالیت مدارس و مراکز آموزش عالی خراسان شمالی",
+        "reason": "تصمیم استانداری خراسان شمالی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خراسان شمالی"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان تهران",
+        "reason": "مدیریت مصرف انرژی و پیشگیری از شیوع آنفلوآنزا",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "تهران"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "تعطیلی ادارات استان یزد",
+        "reason": "مدیریت مصرف انرژی",
+        "type": "holiday",
+        "nationwide": false,
+        "scope": "offices",
+        "cities": [
+          "یزد"
+        ],
+        "isHoliday": true,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان البرز",
+        "reason": "شیوع آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "البرز"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان کرمان",
+        "reason": "شیوع آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کرمان"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان بوشهر",
+        "reason": "مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "بوشهر"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان قزوین",
+        "reason": "شیوع آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "قزوین"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های سیستان و بلوچستان",
+        "reason": "شیوع آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "سیستان و بلوچستان"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های چهارمحال‌وبختیاری",
+        "reason": "شیوع آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "چهارمحال و بختیاری"
+        ],
+        "isHoliday": false,
+        "source": "باشگاه خبرنگاران"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان یزد",
+        "reason": "شیوع آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "یزد"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های کهگیلویه و بویراحمد",
+        "reason": "مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "کهگیلویه و بویراحمد"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان لرستان",
+        "reason": "مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "لرستان"
+        ],
+        "isHoliday": false,
+        "source": "ایسنا"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان همدان",
+        "reason": "شیوع آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "همدان"
+        ],
+        "isHoliday": false,
+        "source": "خبرآنلاین"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان ایلام",
+        "reason": "شیوع آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "ایلام"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های خراسان جنوبی",
+        "reason": "شیوع آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "خراسان جنوبی"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان مرکزی",
+        "reason": "شیوع آنفلوآنزا و مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "مرکزی"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "غیرحضوری شدن مدارس و دانشگاه‌های استان هرمزگان",
+        "reason": "مدیریت مصرف انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "schools",
+        "cities": [
+          "هرمزگان"
+        ],
+        "isHoliday": false,
+        "source": "تابناک"
+      },
+      {
+        "title": "دورکاری دستگاه‌های اجرایی استان اردبیل",
+        "reason": "مدیریت شبکه انرژی",
+        "type": "remote",
+        "nationwide": false,
+        "scope": "offices",
+        "cities": [
+          "اردبیل"
+        ],
+        "isHoliday": false,
+        "source": "خبرگزاری مهر"
+      },
+      {
+        "title": "فعالیت غیرحضوری مدارس سراسر کشور",
+        "reason": "شیوع آنفلوآنزا و آمار بالای ابتلا",
+        "type": "remote",
+        "nationwide": true,
+        "scope": "schools",
+        "cities": [
+          "سراسری"
+        ],
+        "isHoliday": false,
+        "source": "ایرنا"
+      },
+      {
+        "title": "تعطیلی تمامی دفاتر اسناد رسمی کشور",
+        "reason": "تصمیمات اداری",
+        "type": "holiday",
+        "nationwide": true,
+        "scope": "offices",
+        "cities": [
+          "سراسری"
+        ],
+        "isHoliday": true,
+        "source": "مهر"
+      },
+      {
+        "title": "تعطیلی همه واحدهای قضایی و اداری قوه قضاییه",
+        "reason": "تصمیمات اداری",
+        "type": "holiday",
+        "nationwide": true,
+        "scope": "offices",
+        "cities": [
+          "سراسری"
+        ],
+        "isHoliday": true,
+        "source": "ایرنا"
+      }
+    ]
+  },
+  "_meta": {
+    "source": "SmartCal Verified Official + AI Emergency",
+    "checked_years": [
+      "1405",
+      "1406"
+    ],
+    "last_time_ir_check": "1405-9-17",
+    "last_time_ir_check_ts": 1796721872
+  },
   "1405": {
     "1-1": [
       [
         "عید سعید فطر (تعطیل رسمی)",
-        1
-      ],
-      [
-        "عید سعید فطر",
         1
       ]
     ],
@@ -14,30 +1948,42 @@
       [
         "تعطیل به مناسبت عید سعید فطر (تعطیل رسمی)",
         1
-      ],
-      [
-        "تعطیل به مناسبت عید سعید فطر",
-        1
       ]
     ],
     "1-25": [
       [
         "شهادت امام جعفر صادق (ع) (تعطیل رسمی)",
         1
-      ],
+      ]
+    ],
+    "1-30": [
       [
-        "شهادت امام جعفر صادق علیه السلام",
-        1
+        "ولادت حضرت معصومه (س) و روز دختر",
+        0
+      ]
+    ],
+    "2-9": [
+      [
+        "ولادت امام رضا (ع)",
+        0
+      ]
+    ],
+    "2-28": [
+      [
+        "سالروز ازدواج حضرت علی (ع) و حضرت فاطمه (س) و روز ازدواج",
+        0
+      ]
+    ],
+    "3-5": [
+      [
+        "روز عرفه (روز نیایش)",
+        0
       ]
     ],
     "3-6": [
       [
         "عید سعید قربان (تعطیل رسمی)",
         1
-      ],
-      [
-        "روز عرفه",
-        0
       ]
     ],
     "3-14": [
@@ -56,29 +2002,17 @@
       [
         "عاشورای حسینی (تعطیل رسمی)",
         1
-      ],
-      [
-        "تاسوعای حسینی",
-        1
       ]
     ],
     "5-13": [
       [
         "اربعین حسینی (تعطیل رسمی)",
         1
-      ],
-      [
-        "اربعین حسینی",
-        1
       ]
     ],
     "5-21": [
       [
         "رحلت حضرت رسول اکرم (ص) و شهادت امام حسن مجتبی (ع) (تعطیل رسمی)",
-        1
-      ],
-      [
-        "رحلت رسول اکرم؛شهادت امام حسن مجتبی علیه السلام",
         1
       ]
     ],
@@ -106,33 +2040,51 @@
         1
       ]
     ],
+    "9-9": [
+      [
+        "ولادت حضرت فاطمه زهرا (س) و روز زن و مادر",
+        0
+      ]
+    ],
+    "9-20": [
+      [
+        "ولادت امام محمد باقر (ع)",
+        0
+      ]
+    ],
+    "9-22": [
+      [
+        "شهادت امام علی النقی (ع)",
+        0
+      ]
+    ],
+    "9-29": [
+      [
+        "ولادت امام محمد تقی (ع)",
+        0
+      ]
+    ],
     "10-2": [
       [
         "ولادت امام علی (ع) و روز پدر (تعطیل رسمی)",
         1
-      ],
+      ]
+    ],
+    "10-4": [
       [
-        "ولادت امام علی علیه السلام و روز پدر",
-        1
+        "وفات حضرت زینب (س)",
+        0
       ]
     ],
     "10-16": [
       [
         "مبعث حضرت رسول اکرم (ص) (تعطیل رسمی)",
         1
-      ],
-      [
-        "مبعث رسول اکرم (ص)",
-        1
       ]
     ],
     "11-4": [
       [
         "ولادت حضرت قائم (عج) / نیمه شعبان (تعطیل رسمی)",
-        1
-      ],
-      [
-        "ولادت حضرت قائم عجل الله تعالی فرجه و جشن نیمه شعبان",
         1
       ]
     ],
@@ -146,272 +2098,12 @@
       [
         "عید سعید فطر (تعطیل رسمی)",
         1
-      ],
-      [
-        "عید سعید فطر",
-        1
       ]
     ],
     "12-20": [
       [
         "تعطیل به مناسبت عید سعید فطر (تعطیل رسمی)",
         1
-      ],
-      [
-        "تعطیل به مناسبت عید سعید فطر",
-        1
-      ]
-    ],
-    "1-30": [
-      [
-        "ولادت حضرت معصومه (س) و روز دختر",
-        0
-      ],
-      [
-        "ولادت حضرت معصومه سلام الله علیها و روز دختران",
-        0
-      ]
-    ],
-    "2-9": [
-      [
-        "ولادت امام رضا (ع)",
-        0
-      ],
-      [
-        "ولادت امام رضا علیه السلام",
-        0
-      ]
-    ],
-    "2-28": [
-      [
-        "سالروز ازدواج حضرت علی (ع) و حضرت فاطمه (س) و روز ازدواج",
-        0
-      ],
-      [
-        "شهادت امام محمد تقی علیه السلام",
-        0
-      ]
-    ],
-    "3-5": [
-      [
-        "روز عرفه (روز نیایش)",
-        0
-      ]
-    ],
-    "9-9": [
-      [
-        "ولادت حضرت فاطمه زهرا (س) و روز زن و مادر",
-        0
-      ]
-    ],
-    "9-20": [
-      [
-        "ولادت امام محمد باقر (ع)",
-        0
-      ],
-      [
-        "ولادت امام محمد باقر علیه السلام",
-        1
-      ]
-    ],
-    "9-22": [
-      [
-        "شهادت امام علی النقی (ع)",
-        0
-      ],
-      [
-        "شهادت امام علی النقی الهادی علیه السلام",
-        0
-      ]
-    ],
-    "9-29": [
-      [
-        "ولادت امام محمد تقی (ع)",
-        0
-      ],
-      [
-        "ولادت امام محمد تقی علیه السلام",
-        0
-      ]
-    ],
-    "3-4": [
-      [
-        "شهادت امام محمد باقر علیه السلام",
-        0
-      ]
-    ],
-    "3-7": [
-      [
-        "عید سعید قربان",
-        1
-      ]
-    ],
-    "3-12": [
-      [
-        "ولادت امام علی النقی الهادی علیه السلام",
-        0
-      ]
-    ],
-    "3-15": [
-      [
-        "عید سعید غدیر خم",
-        1
-      ]
-    ],
-    "3-17": [
-      [
-        "ولادت امام موسی کاظم علیه السلام",
-        0
-      ]
-    ],
-    "4-5": [
-      [
-        "عاشورای حسینی",
-        1
-      ]
-    ],
-    "4-7": [
-      [
-        "شهادت امام زین العابدین علیه السلام",
-        0
-      ]
-    ],
-    "5-23": [
-      [
-        "شهادت امام رضا علیه السلام",
-        1
-      ]
-    ],
-    "5-24": [
-      [
-        "هجرت پیامبر اکرم از مکه به مدینه",
-        0
-      ]
-    ],
-    "5-31": [
-      [
-        "شهادت امام حسن عسکری علیه السلام",
-        1
-      ]
-    ],
-    "6-4": [
-      [
-        "میلاد رسول اکرم به روایت اهل سنت",
-        0
-      ]
-    ],
-    "6-9": [
-      [
-        "میلاد رسول اکرم و امام جعفر صادق علیه السلام",
-        1
-      ]
-    ],
-    "6-29": [
-      [
-        "ولادت امام حسن عسکری علیه السلام",
-        0
-      ]
-    ],
-    "6-31": [
-      [
-        "وفات حضرت معصومه سلام الله علیها",
-        0
-      ]
-    ],
-    "7-10": [
-      [
-        "مهر روز،جشن مهرگان",
-        1
-      ]
-    ],
-    "7-25": [
-      [
-        "ولادت حضرت زینب سلام الله علیها و روز پرستار و بهورز",
-        0
-      ]
-    ],
-    "8-15": [
-      [
-        "جشن میانه پاییز",
-        1
-      ]
-    ],
-    "8-23": [
-      [
-        "شهادت حضرت فاطمه زهرا سلام الله علیها",
-        1
-      ]
-    ],
-    "9-10": [
-      [
-        "ولادت حضرت فاطمه زهرا سلام الله علیها و روز مادر",
-        0
-      ]
-    ],
-    "10-4": [
-      [
-        "وفات حضرت زینب سلام الله علیها",
-        1
-      ]
-    ],
-    "10-14": [
-      [
-        "شهادت امام موسی کاظم علیه السلام",
-        0
-      ]
-    ],
-    "10-22": [
-      [
-        "ولادت سالار شهیدان، امام حسین علیه السلام و روز پاسدار",
-        0
-      ]
-    ],
-    "10-23": [
-      [
-        "ولادت ابوالفضل العباس علیه السلام و روز جانباز",
-        0
-      ]
-    ],
-    "10-24": [
-      [
-        "ولادت امام زین العابدین علیه السلام",
-        0
-      ]
-    ],
-    "10-30": [
-      [
-        "ولادت علی اکبر علیه السلام و روز جوان",
-        0
-      ]
-    ],
-    "12-4": [
-      [
-        "ولادت امام حسن مجتبی علیه السلام",
-        0
-      ]
-    ],
-    "12-7": [
-      [
-        "شب قدر",
-        1
-      ]
-    ],
-    "12-8": [
-      [
-        "ضربت خوردن حضرت علی علیه السلام",
-        0
-      ]
-    ],
-    "12-10": [
-      [
-        "شهادت حضرت علی علیه السلام",
-        1
-      ]
-    ],
-    "12-11": [
-      [
-        "شب قدر",
-        0
       ]
     ]
   },
@@ -420,29 +2112,41 @@
       [
         "شهادت امام جعفر صادق (ع) (تعطیل رسمی)",
         1
-      ],
+      ]
+    ],
+    "1-19": [
       [
-        "شهادت امام جعفر صادق علیه السلام",
-        1
+        "ولادت حضرت معصومه (س) و روز دختر",
+        0
+      ]
+    ],
+    "1-29": [
+      [
+        "ولادت امام رضا (ع)",
+        0
+      ]
+    ],
+    "2-18": [
+      [
+        "سالروز ازدواج حضرت علی (ع) و حضرت فاطمه (س) و روز ازدواج",
+        0
+      ]
+    ],
+    "2-26": [
+      [
+        "روز عرفه (روز نیایش)",
+        0
       ]
     ],
     "2-27": [
       [
         "عید سعید قربان (تعطیل رسمی)",
         1
-      ],
-      [
-        "عید سعید قربان",
-        1
       ]
     ],
     "3-4": [
       [
         "عید سعید غدیر خم (تعطیل رسمی)",
-        1
-      ],
-      [
-        "عید سعید غدیر خم",
         1
       ]
     ],
@@ -455,10 +2159,6 @@
     "3-25": [
       [
         "عاشورای حسینی (تعطیل رسمی)",
-        1
-      ],
-      [
-        "تاسوعای حسینی",
         1
       ]
     ],
@@ -498,33 +2198,33 @@
         1
       ]
     ],
+    "8-28": [
+      [
+        "ولادت حضرت فاطمه زهرا (س) و روز زن و مادر",
+        0
+      ]
+    ],
     "9-21": [
       [
         "ولادت امام علی (ع) و روز پدر (تعطیل رسمی)",
         1
-      ],
+      ]
+    ],
+    "9-23": [
       [
-        "ولادت امام علی علیه السلام و روز پدر",
-        1
+        "وفات حضرت زینب (س)",
+        0
       ]
     ],
     "10-5": [
       [
         "مبعث حضرت رسول اکرم (ص) (تعطیل رسمی)",
         1
-      ],
-      [
-        "مبعث رسول اکرم (ص)",
-        1
       ]
     ],
     "10-23": [
       [
         "ولادت حضرت قائم (عج) / نیمه شعبان (تعطیل رسمی)",
-        1
-      ],
-      [
-        "ولادت حضرت قائم عجل الله تعالی فرجه و جشن نیمه شعبان",
         1
       ]
     ],
@@ -538,313 +2238,13 @@
       [
         "عید سعید فطر (تعطیل رسمی)",
         1
-      ],
-      [
-        "عید سعید فطر",
-        1
       ]
     ],
     "12-9": [
       [
         "تعطیل به مناسبت عید سعید فطر (تعطیل رسمی)",
         1
-      ],
-      [
-        "تعطیل به مناسبت عید سعید فطر",
-        1
-      ]
-    ],
-    "1-19": [
-      [
-        "ولادت حضرت معصومه (س) و روز دختر",
-        0
-      ]
-    ],
-    "1-29": [
-      [
-        "ولادت امام رضا (ع)",
-        0
-      ]
-    ],
-    "2-18": [
-      [
-        "سالروز ازدواج حضرت علی (ع) و حضرت فاطمه (س) و روز ازدواج",
-        0
-      ]
-    ],
-    "2-26": [
-      [
-        "روز عرفه (روز نیایش)",
-        0
-      ],
-      [
-        "روز عرفه",
-        0
-      ]
-    ],
-    "8-28": [
-      [
-        "ولادت حضرت فاطمه زهرا (س) و روز زن و مادر",
-        0
-      ]
-    ],
-    "1-20": [
-      [
-        "ولادت حضرت معصومه سلام الله علیها و روز دختران",
-        1
-      ]
-    ],
-    "1-30": [
-      [
-        "ولادت امام رضا علیه السلام",
-        0
-      ]
-    ],
-    "2-17": [
-      [
-        "شهادت امام محمد تقی علیه السلام",
-        1
-      ]
-    ],
-    "2-24": [
-      [
-        "شهادت امام محمد باقر علیه السلام",
-        1
-      ]
-    ],
-    "3-1": [
-      [
-        "ولادت امام علی النقی الهادی علیه السلام",
-        0
-      ]
-    ],
-    "3-6": [
-      [
-        "ولادت امام موسی کاظم علیه السلام",
-        0
-      ]
-    ],
-    "3-26": [
-      [
-        "عاشورای حسینی",
-        1
-      ]
-    ],
-    "3-28": [
-      [
-        "شهادت امام زین العابدین علیه السلام",
-        1
-      ]
-    ],
-    "4-3": [
-      [
-        "اربعین حسینی",
-        1
-      ]
-    ],
-    "4-11": [
-      [
-        "رحلت رسول اکرم؛شهادت امام حسن مجتبی علیه السلام",
-        1
-      ]
-    ],
-    "4-12": [
-      [
-        "شهادت امام رضا علیه السلام",
-        1
-      ]
-    ],
-    "4-13": [
-      [
-        "هجرت پیامبر اکرم از مکه به مدینه",
-        0
-      ]
-    ],
-    "4-20": [
-      [
-        "شهادت امام حسن عسکری علیه السلام",
-        1
-      ]
-    ],
-    "4-24": [
-      [
-        "میلاد رسول اکرم به روایت اهل سنت",
-        0
-      ]
-    ],
-    "4-29": [
-      [
-        "میلاد رسول اکرم و امام جعفر صادق علیه السلام",
-        1
-      ]
-    ],
-    "6-19": [
-      [
-        "ولادت امام حسن عسکری علیه السلام",
-        1
-      ]
-    ],
-    "6-21": [
-      [
-        "وفات حضرت معصومه سلام الله علیها",
-        0
-      ]
-    ],
-    "7-14": [
-      [
-        "ولادت حضرت زینب سلام الله علیها و روز پرستار و بهورز",
-        0
-      ]
-    ],
-    "8-12": [
-      [
-        "شهادت حضرت فاطمه زهرا سلام الله علیها",
-        1
-      ]
-    ],
-    "8-29": [
-      [
-        "ولادت حضرت فاطمه زهرا سلام الله علیها و روز مادر",
-        0
-      ]
-    ],
-    "9-9": [
-      [
-        "ولادت امام محمد باقر علیه السلام",
-        0
-      ]
-    ],
-    "9-11": [
-      [
-        "شهادت امام علی النقی الهادی علیه السلام",
-        0
-      ]
-    ],
-    "9-18": [
-      [
-        "ولادت امام محمد تقی علیه السلام",
-        0
-      ]
-    ],
-    "9-23": [
-      [
-        "وفات حضرت زینب سلام الله علیها",
-        0
-      ]
-    ],
-    "10-3": [
-      [
-        "شهادت امام موسی کاظم علیه السلام",
-        1
-      ]
-    ],
-    "10-11": [
-      [
-        "ولادت سالار شهیدان، امام حسین علیه السلام و روز پاسدار",
-        0
-      ]
-    ],
-    "10-12": [
-      [
-        "ولادت ابوالفضل العباس علیه السلام و روز جانباز",
-        0
-      ]
-    ],
-    "10-13": [
-      [
-        "ولادت امام زین العابدین علیه السلام",
-        0
-      ]
-    ],
-    "10-19": [
-      [
-        "ولادت علی اکبر علیه السلام و روز جوان",
-        0
-      ]
-    ],
-    "11-23": [
-      [
-        "ولادت امام حسن مجتبی علیه السلام",
-        0
-      ]
-    ],
-    "11-26": [
-      [
-        "شب قدر",
-        0
-      ]
-    ],
-    "11-27": [
-      [
-        "ضربت خوردن حضرت علی علیه السلام",
-        0
-      ]
-    ],
-    "11-29": [
-      [
-        "شهادت حضرت علی علیه السلام",
-        1
-      ]
-    ],
-    "12-30": [
-      [
-        "شب قدر",
-        0
       ]
     ]
-  },
-  "emergency": {
-    "1405-9-11": [
-      {
-        "title": "مدارس و دانشگاه‌های خوزستان چهارشنبه غیرحضوری شدند",
-        "reason": "نامشخص",
-        "scope": "schools",
-        "cities": [
-          "خوزستان"
-        ],
-        "isHoliday": false,
-        "source": "ایرنا"
-      },
-      {
-        "title": "فعالیت همه مقاطع تحصیلی مدارس استان کرمانشاه فردا چهارشنبه غیرحضوری شد",
-        "reason": "شیوع بیماری آنفلوانزا",
-        "scope": "schools",
-        "cities": [
-          "کرمانشاه"
-        ],
-        "isHoliday": false,
-        "source": "ایرنا"
-      },
-      {
-        "title": "مدارس آذربایجان غربی چهارشنبه غیرحضوری شد",
-        "reason": "تصمیم کمیته سلامت استان",
-        "scope": "schools",
-        "cities": [
-          "آذربایجان غربی",
-          "ارومیه"
-        ],
-        "isHoliday": false,
-        "source": "خبرگزاری مهر"
-      },
-      {
-        "title": "مدارس کرمانشاه چهارشنبه در تمام مقاطع غیرحضوری شد",
-        "reason": "نامشخص",
-        "scope": "schools",
-        "cities": [
-          "کرمانشاه"
-        ],
-        "isHoliday": false,
-        "source": "خبرگزاری مهر"
-      }
-    ]
-  },
-  "_meta": {
-    "source": "time.ir + SmartCal AI",
-    "checked_years": [
-      "1405",
-      "1406"
-    ],
-    "last_time_ir_check": "1405-9-10",
-    "last_time_ir_check_ts": 1796132113
   }
 }
