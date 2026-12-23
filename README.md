@@ -1,11 +1,11 @@
 <div align="center">
 
-# 🌐 Smart Cal PWA — تقویم هوشمند وب‌اپلیکیشن (`v82.0`)
+# 🌐 Smart Cal PWA — تقویم هوشمند وب‌اپلیکیشن (`v82.1`)
 
 **نسخه وب‌اپلیکیشن پیشرونده (Progressive Web App) تقویم هوشمند Smart Cal — قابل اجرا روی تمام مرورگرها و قابل نصب تمام‌صفحه (Edge-to-Edge) روی iOS (آیفون)، اندروید، ویندوز و مک بدون نیاز به استور**
 
 [![Live App](https://img.shields.io/badge/Live%20PWA-Launch%20Now-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://siavicii.github.io/SmartCalender-PWA/)
-[![Version](https://img.shields.io/badge/Version-v82.0-10B981?style=for-the-badge)](https://siavicii.github.io/SmartCalender-PWA/)
+[![Version](https://img.shields.io/badge/Version-v82.1-10B981?style=for-the-badge)](https://siavicii.github.io/SmartCalender-PWA/)
 [![Offline](https://img.shields.io/badge/Offline%20Ready-WOFF2%20%2B%20SW-8B5CF6?style=for-the-badge)](#)
 [![Languages](https://img.shields.io/badge/Languages-FA%20%7C%20KU%20%7C%20EN-F59E0B?style=for-the-badge)](#)
 
@@ -17,7 +17,7 @@
 
 ---
 
-## ✨ امکانات کلیدی نسخه `v82.0`
+## ✨ امکانات کلیدی نسخه `v82.1`
 
 <div align="center">
 
