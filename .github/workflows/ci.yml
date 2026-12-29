@@ -26,7 +26,7 @@ jobs:
           import json, re, sys
           v = json.load(open("version.json"))["version"]
           m = json.load(open("manifest.json"))["version"]
-          app = re.search(r'const VER = "v([^"]+)"', open("js/app.js", encoding="utf8")).group(1)
+          app = re.search(r'const VER = "v([^"]+)"', open("js/app.js", encoding="utf8").read()).group(1)
           print("version.json", v, "| manifest", m, "| app.js", app)
           sys.exit(0 if v == m == app else 1)
           PY
